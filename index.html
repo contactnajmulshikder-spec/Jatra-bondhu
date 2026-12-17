@@ -1161,7 +1161,7 @@
         type: document.getElementById("bk-type").options[document.getElementById("bk-type").selectedIndex].text,
         returnDate: document.getElementById("bk-return").value,
         passengers: document.getElementById("bk-passengers").value,
-        notes: document.getElementById("bk-notes").value.trim()
+        notes: document.getElementById("bk-notes").value.trim()  
       };
       renderConfirmation(lastBooking);
       navigate("confirmation");
